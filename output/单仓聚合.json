@@ -41,7 +41,7 @@
   "sites": [
     {
       "key": "notice_update",
-      "name": "🕐更新时间：2026-12-23 16:22:19（北京时间）",
+      "name": "🕐更新时间：2026-12-24 03:48:05（北京时间）",
       "type": 3,
       "api": "csp_Notice",
       "searchable": 0
@@ -1549,7 +1549,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261221】🐮",
+      "name": "🐮【更新日期:20261224】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -1873,6 +1873,14 @@
       "name": "🤡共和┃动漫🤡",
       "type": 3,
       "api": "csp_AnimeAiGongHeGuoGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "AnimeVivyTV",
+      "name": "🤡微微┃动漫🤡",
+      "type": 3,
+      "api": "csp_AnimeVivyTVGuard",
       "searchable": 1,
       "changeable": 0
     },
