@@ -12,14 +12,14 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-24 03:48:05（北京时间） · 成功 **7/10** 个源
+> 🔄 最近更新：2026-12-24 16:20:09（北京时间） · 成功 **6/10** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
 | 肥猫 | ✅ 成功 | `http://肥猫.net/tv` |
 | 东篱 | ✅ 成功 | `https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/api.json` |
 | 王二小 | ✅ 成功 | `https://9280.kstore.vip/aiwex.json` |
-| dxawi | ✅ 成功 | `https://dxawi.github.io/0/0.json` |
+| dxawi | ❌ 失败 | 404 Client Error: Not Found for url: https://dxawi.github... |
 | 4K小盒子 | ✅ 成功 | `http://xhztv.top/4k.json` |
 | 动漫城 | ✅ 成功 | `https://www.yingm.cc/dm/dm.json` |
 | 肥猫(新) | ❌ 失败 | Invalid URL '': No scheme supplied. Perhaps you meant htt... |
