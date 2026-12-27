@@ -41,7 +41,7 @@
   "sites": [
     {
       "key": "notice_update",
-      "name": "🕐更新时间：2026-12-27 16:14:00（北京时间）",
+      "name": "🕐更新时间：2026-12-28 02:44:11（北京时间）",
       "type": 3,
       "api": "csp_Notice",
       "searchable": 0
@@ -2325,7 +2325,7 @@
     },
     {
       "key": "4k_豆瓣",
-      "name": "🔥公众号：聚玩盒",
+      "name": "🔥官网：juwanhezi.com",
       "type": 3,
       "api": "csp_DouDou",
       "searchable": 0,
@@ -4091,7 +4091,7 @@
     },
     {
       "key": "drpy_js_豆瓣",
-      "name": "🔥聚玩盒子4K",
+      "name": "🔥聚玩盒子4K-源失效多，建议官网换新",
       "type": 3,
       "api": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
       "ext": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/douban.js"
