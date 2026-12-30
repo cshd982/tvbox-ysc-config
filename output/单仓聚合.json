@@ -41,7 +41,7 @@
   "sites": [
     {
       "key": "notice_update",
-      "name": "🕐更新时间：2026-12-30 17:00:39（北京时间）",
+      "name": "🕐更新时间：2026-12-31 04:34:32（北京时间）",
       "type": 3,
       "api": "csp_Notice",
       "searchable": 0
@@ -1549,7 +1549,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261224】🐮",
+      "name": "🐮【更新日期:20261231】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
